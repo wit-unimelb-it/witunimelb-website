@@ -4,6 +4,7 @@ import About from "@/components/About";
 import Navbar from "@/components/Navbar";
 import Experience from "@/components/Experience";
 import Projects from "@/components/Projects";
+import TechStack from "@/components/TechStack";
 import More from "@/components/More";
 import Datasci from "@/components/Datasci";
 import Contact from "@/components/Contact";
@@ -19,7 +20,7 @@ export default function Page() {
       </section>
 
       <section id="about">
-        < About/>
+        <About />
       </section>
 
       <section id="projects">

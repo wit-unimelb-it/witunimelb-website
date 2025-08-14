@@ -24,22 +24,22 @@ const Navbar: React.FC = () => {
     };
 
     const navItems = [
-        { name: 'About', id: 'about' },
-        { name: 'Experience', id: 'experience' },
-        { name: 'Projects', id: 'projects' },
-        { name: 'Tech Stack', id: 'techstack' },
-        { name: 'Contact', id: 'contact' }
+        { name: 'About Us', id: 'about' },
+        { name: 'Our Programs', id: 'experience' },
+        { name: 'Our Projects', id: 'projects' },
+        { name: 'Our Values', id: 'more' },
+        { name: 'Get In Touch', id: 'contact' }
     ];
 
     return (
         <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-            scrolled ? 'bg-gray-900/95 backdrop-blur-md border-b border-gray-700' : 'bg-transparent'
+            scrolled ? 'bg-white/95 backdrop-blur-md border-b border-gray-200 shadow-sm' : 'bg-transparent'
         }`}>
             <div className="max-w-7xl mx-auto px-6 py-4">
                 <div className="flex items-center justify-between">
                     {/* Logo */}
                     <div 
-                        className="text-xl font-bold text-white cursor-pointer hover:text-blue-400 transition-colors"
+                        className="text-xl font-bold text-gray-900 cursor-pointer hover:text-purple-600 transition-colors"
                         onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
                     >
                         WIT UniMelb
@@ -51,7 +51,7 @@ const Navbar: React.FC = () => {
                             <button
                                 key={item.id}
                                 onClick={() => scrollToSection(item.id)}
-                                className="text-gray-300 hover:text-white transition-colors duration-200 font-medium"
+                                className="text-gray-600 hover:text-gray-900 transition-colors duration-200 font-medium"
                             >
                                 {item.name}
                             </button>
@@ -61,14 +61,14 @@ const Navbar: React.FC = () => {
                     {/* CTA Button */}
                     <button
                         onClick={() => scrollToSection('contact')}
-                        className="hidden md:block bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded-full transition-colors duration-200 font-medium"
+                        className="hidden md:block bg-purple-600 hover:bg-purple-700 text-white px-6 py-2 rounded-full transition-colors duration-200 font-medium"
                     >
-                        Get in Touch
+                        Get In Touch
                     </button>
                     
                     {/* Mobile Menu Button */}
                     <button
-                        className="md:hidden text-white"
+                        className="md:hidden text-gray-900"
                         onClick={() => setIsMenuOpen(!isMenuOpen)}
                     >
                         <svg
@@ -98,22 +98,22 @@ const Navbar: React.FC = () => {
 
                 {/* Mobile Menu */}
                 {isMenuOpen && (
-                    <div className="md:hidden mt-4 pb-4 border-t border-gray-700">
+                    <div className="md:hidden mt-4 pb-4 border-t border-gray-200">
                         <div className="flex flex-col space-y-4 mt-4">
                             {navItems.map((item) => (
                                 <button
                                     key={item.id}
                                     onClick={() => scrollToSection(item.id)}
-                                    className="text-gray-300 hover:text-white transition-colors duration-200 font-medium text-left"
+                                    className="text-gray-600 hover:text-gray-900 transition-colors duration-200 font-medium text-left"
                                 >
                                     {item.name}
                                 </button>
                             ))}
                             <button
                                 onClick={() => scrollToSection('contact')}
-                                className="bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded-full transition-colors duration-200 font-medium w-fit"
+                                className="bg-purple-600 hover:bg-purple-700 text-white px-6 py-2 rounded-full transition-colors duration-200 font-medium w-fit"
                             >
-                                Get in Touch
+                                Get In Touch
                             </button>
                         </div>
                     </div>
